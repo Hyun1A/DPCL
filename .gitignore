@@ -1,0 +1,6 @@
+datasets
+collections/
+results/
+__pycache__/
+*.pyc
+*.log
